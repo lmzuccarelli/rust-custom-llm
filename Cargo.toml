@@ -1,0 +1,12 @@
+[package]
+name = "rust-custom-llm"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.102"
+burn = {version = "0.20.1", features = ["dataset","train","cuda"]}
+lazy_static = "1.5.0"
+rand = "0.10.0"
+safetensors = "0.7.0"
+tiktoken-rs = "0.10.0"
